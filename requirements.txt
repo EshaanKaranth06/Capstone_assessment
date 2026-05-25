@@ -1,0 +1,32 @@
+# --- Core API & Server ---
+fastapi
+uvicorn
+python-dotenv
+pydantic
+pytest
+
+# --- Machine Learning & NLP ---
+sentence-transformers
+gliner
+huggingface_hub
+smolagents
+
+# --- Vector Database ---
+qdrant-client
+
+# --- Data Processing & Ingestion ---
+pandas
+tqdm
+pdfplumber
+
+# --- Testing & Evaluation (Advanced Rubric) ---
+deepeval
+
+
+# --- Web Interface ---
+streamlit
+
+# --- Agentic flow ---
+langgraph 
+langchain-huggingface 
+langchain-core
